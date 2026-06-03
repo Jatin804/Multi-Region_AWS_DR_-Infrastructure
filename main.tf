@@ -1,4 +1,4 @@
-# Root main.tf
+# main.tf
 
 module "primary_infrastructure" {
   source = "./environments/primary"
